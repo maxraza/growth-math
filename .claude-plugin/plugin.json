@@ -1,0 +1,10 @@
+{
+  "name": "growth-math",
+  "description": "Tested growth, pricing and AI unit-economics maths for Claude: retention half-life and LTV, price elasticity, break-even ROAS and CPA, a Growth Health Score diagnostic, LLM token cost and local VRAM sizing, and insurance loss ratios. Each skill runs the bundled growth-math CLI, so answers come from computed numbers, not mental arithmetic.",
+  "version": "0.1.0",
+  "author": { "name": "Hassan Raza", "url": "https://hraza.online" },
+  "homepage": "https://github.com/maxraza/growth-math",
+  "repository": "https://github.com/maxraza/growth-math",
+  "license": "MIT",
+  "keywords": ["growth", "pricing", "retention", "elasticity", "roas", "unit-economics", "llm-cost", "vram", "insurance"]
+}

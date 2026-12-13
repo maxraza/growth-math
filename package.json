@@ -1,0 +1,38 @@
+{
+  "name": "growth-math",
+  "version": "0.1.0",
+  "description": "Small, tested, dependency-free maths for growth, pricing and AI unit economics: retention half-life, price elasticity, break-even ROAS, a growth health score, LLM token cost, local LLM VRAM, insurance loss ratios. Ships a JSON CLI and Claude skills.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
+    "./retention": { "types": "./dist/retention.d.ts", "default": "./dist/retention.js" },
+    "./elasticity": { "types": "./dist/elasticity.d.ts", "default": "./dist/elasticity.js" },
+    "./roas": { "types": "./dist/roas.d.ts", "default": "./dist/roas.js" },
+    "./health-score": { "types": "./dist/health-score.d.ts", "default": "./dist/health-score.js" },
+    "./llm-cost": { "types": "./dist/llm-cost.d.ts", "default": "./dist/llm-cost.js" },
+    "./vram": { "types": "./dist/vram.d.ts", "default": "./dist/vram.js" },
+    "./loss-ratio": { "types": "./dist/loss-ratio.d.ts", "default": "./dist/loss-ratio.js" },
+    "./earning": { "types": "./dist/earning.d.ts", "default": "./dist/earning.js" }
+  },
+  "bin": { "growth-math": "./dist/cli.js" },
+  "files": ["dist", "src", "skills", ".claude-plugin", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "tsx test/test.ts && node test/cli-smoke.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.test.json --noEmit"
+  },
+  "engines": { "node": ">=18" },
+  "keywords": ["growth", "pricing", "retention", "churn", "ltv", "elasticity", "roas", "unit-economics", "llm", "token-cost", "vram", "insurance", "loss-ratio", "claude", "claude-skills"],
+  "author": "Hassan Raza (https://hraza.online)",
+  "homepage": "https://github.com/maxraza/growth-math#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/maxraza/growth-math.git" },
+  "bugs": { "url": "https://github.com/maxraza/growth-math/issues" },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

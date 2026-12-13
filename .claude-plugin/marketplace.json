@@ -1,0 +1,22 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "growth-math",
+  "description": "Growth, pricing and AI unit-economics skills backed by a tested maths library.",
+  "owner": { "name": "Hassan Raza", "url": "https://hraza.online" },
+  "plugins": [
+    {
+      "name": "growth-math",
+      "source": "./",
+      "skills": [
+        "./skills/retention-math",
+        "./skills/pricing-elasticity",
+        "./skills/paid-acquisition-break-even",
+        "./skills/growth-health-check",
+        "./skills/llm-unit-economics",
+        "./skills/insurance-ratios"
+      ],
+      "description": "Six skills for retention, pricing, paid acquisition, growth diagnostics, LLM cost and insurance ratios. Each one runs the bundled growth-math CLI for its numbers.",
+      "category": "productivity"
+    }
+  ]
+}
