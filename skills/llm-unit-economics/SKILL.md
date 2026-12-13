@@ -20,7 +20,7 @@ node "<skill base>/../../dist/cli.js" vram '{"paramsB": 8, "bitsPerWeight": 4.85
 node "<skill base>/../../dist/cli.js" vram-max-context '{"paramsB": 8, "bitsPerWeight": 4.85, "layers": 32, "kvWidth": 1024, "kvBytes": 2, "cardGb": 16}'
 ```
 
-If the plugin files are not on disk, `npx -y github:maxraza/growth-math <command> '<json>'` runs
+If the plugin files are not on disk, `npx -y growth-math <command> '<json>'` runs
 the same CLI.
 
 ## Prices are dated

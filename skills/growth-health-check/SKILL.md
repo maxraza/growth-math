@@ -18,7 +18,7 @@ node "<skill base>/../../dist/cli.js" health-questions
 node "<skill base>/../../dist/cli.js" health-score '{"answers": {"<question id>": 3, "...": 1}}'
 ```
 
-If the plugin files are not on disk, `npx -y github:maxraza/growth-math <command> '<json>'` runs
+If the plugin files are not on disk, `npx -y growth-math <command> '<json>'` runs
 the same CLI.
 
 ## Steps

@@ -15,7 +15,7 @@ node "<skill base>/../../dist/cli.js" loss-ratio '{"earnedPremium": 1000000, "in
 node "<skill base>/../../dist/cli.js" earning '{"premium": 1200, "inception": "2026-03-15", "cancellation": "2026-09-30"}'
 ```
 
-If the plugin files are not on disk, `npx -y github:maxraza/growth-math <command> '<json>'` runs
+If the plugin files are not on disk, `npx -y growth-math <command> '<json>'` runs
 the same CLI.
 
 ## Ratios

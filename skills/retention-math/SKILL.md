@@ -18,7 +18,7 @@ node "<skill base>/../../dist/cli.js" retention '{"churn": 0.05, "arpu": 100, "g
 node "<skill base>/../../dist/cli.js" retention-curve '{"churn": 0.05, "months": 24}'
 ```
 
-If the plugin files are not on disk, `npx -y github:maxraza/growth-math retention '<json>'` runs
+If the plugin files are not on disk, `npx -y growth-math retention '<json>'` runs
 the same CLI.
 
 ## Inputs

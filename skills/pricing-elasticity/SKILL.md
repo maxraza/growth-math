@@ -17,7 +17,7 @@ node "<skill base>/../../dist/cli.js" elasticity '{"p1": 100, "q1": 1000, "p2": 
 node "<skill base>/../../dist/cli.js" elasticity-project '{"p1": 100, "q1": 1000, "p2": 110, "q2": 920, "price": 115, "unitCost": 40}'
 ```
 
-If the plugin files are not on disk, `npx -y github:maxraza/growth-math <command> '<json>'` runs
+If the plugin files are not on disk, `npx -y growth-math <command> '<json>'` runs
 the same CLI.
 
 ## Inputs

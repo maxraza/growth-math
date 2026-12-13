@@ -17,7 +17,7 @@ node "<skill base>/../../dist/cli.js" roas '{"price": 100, "cogs": 40, "fulfilme
 node "<skill base>/../../dist/cli.js" campaign '{"spend": 5000, "revenue": 12000, "margin": 0.45}'
 ```
 
-If the plugin files are not on disk, `npx -y github:maxraza/growth-math <command> '<json>'` runs
+If the plugin files are not on disk, `npx -y growth-math <command> '<json>'` runs
 the same CLI.
 
 ## Inputs

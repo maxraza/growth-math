@@ -1,5 +1,7 @@
 # growth-math
 
+[![npm](https://img.shields.io/npm/v/growth-math)](https://www.npmjs.com/package/growth-math) [![CI](https://github.com/maxraza/growth-math/actions/workflows/ci.yml/badge.svg)](https://github.com/maxraza/growth-math/actions/workflows/ci.yml) [![licence](https://img.shields.io/npm/l/growth-math)](LICENSE)
+
 Small, tested, dependency-free maths for growth, pricing and AI unit economics, plus a set of
 Claude skills that use it.
 
@@ -34,10 +36,11 @@ It powers the calculators in [Labs on hraza.online](https://hraza.online/labs).
 ## Install
 
 ```bash
-npm install github:maxraza/growth-math
+npm install growth-math
 ```
 
-The built `dist/` is committed, so installing from GitHub needs no build step. Node 18 or newer.
+Node 18 or newer. To track the repo directly, `npm install github:maxraza/growth-math` also works:
+the built `dist/` is committed, so it needs no build step.
 
 ## Use the library
 
@@ -60,9 +63,9 @@ Each module is also importable on its own: `import { computeVram } from "growth-
 ## Use the CLI
 
 ```bash
-npx github:maxraza/growth-math help
-npx github:maxraza/growth-math retention '{"churn": 0.05, "arpu": 100, "grossMargin": 0.8}'
-echo '{"price": 100, "cogs": 40, "fulfilment": 10}' | npx github:maxraza/growth-math roas
+npx growth-math help
+npx growth-math retention '{"churn": 0.05, "arpu": 100, "grossMargin": 0.8}'
+echo '{"price": 100, "cogs": 40, "fulfilment": 10}' | npx growth-math roas
 ```
 
 Input is a JSON object, as an argument or on stdin. Output is JSON on stdout. Bad input exits
